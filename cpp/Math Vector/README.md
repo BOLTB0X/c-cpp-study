@@ -146,7 +146,7 @@ Vector3 result = {
 };
 ```
 
-### 터 뺄셈 (Subtraction)
+### 벡터 뺄셈 (Subtraction)
 
 $$
 A-B=(A_x-B_x,\ A_y-B_y,\ A_z-B_z)
@@ -214,8 +214,10 @@ float Dot(const Vector3& a, const Vector3& b) {
 **카메라의 시야 영역(View Frustum) 밖에 있는 오브젝트를 렌더링 대상에서 제외하는 최적화 기법**
 
 <div style="text-align: center;">
+
 <img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*ooZBuRZozPwl9A7pEhU-XQ.png" alt="Example Image" width="70%"> <br/>
 이미지 출처: https://aayushsoni92.medium.com/culling-in-game-development-710e12c347d4
+
 </div>
 
 카메라가 볼 수 있는 영역을 **Frustum** 이라고 하고, 이 영역은 일반적으로 6개의 평면(Plane)으로 구성
@@ -375,7 +377,9 @@ Vector3 right = Normalize(Cross(forward, up));
 **Backface Culling은 카메라를 바라보지 않는 삼각형의 뒷면을 렌더링하지 않는 기법**
 
 <div style="text-align: center;">
-<img src="https://cgraph.ru/files/lecture/lec495_1115.png" alt="Example Image" width="70%">
+
+  <img src="https://cgraph.ru/files/lecture/lec495_1115.png" alt="Example Image" width="70%">
+
 </div>
 
 *큐브의 앞면은 카메라를 향하고 있지만, 뒷면은 카메라 반대쪽을 향하고 있는데*
